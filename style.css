@@ -1,0 +1,34 @@
+/* Global */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    background: url('https://jamuna.tv/') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Product Card */
+.product-card {
+    transition: 0.3s;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+/* Images */
+img {
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+}
